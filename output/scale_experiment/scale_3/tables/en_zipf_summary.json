@@ -1,0 +1,14 @@
+{
+  "token_count": 21911,
+  "top_word": "the",
+  "top_count": 25413,
+  "full_fit_slope": -1.3847037307534766,
+  "full_fit_intercept": 5.923867124879237,
+  "full_fit_r2": 0.9692920680837552,
+  "head_fit_top_n": 3000,
+  "head_fit_slope": -0.98457105730855,
+  "head_fit_intercept": 4.713426574701546,
+  "head_fit_r2": 0.9926983353595767,
+  "zipf_like": true,
+  "plot_top_n": 3000
+}

@@ -1,0 +1,14 @@
+Ground expression - Wikipedia
+
+In mathematical logic , a ground term of a formal system is a term that does not contain any variables . Similarly, a ground formula is a formula that does not contain any variables.
+In first-order logic with identity with constant symbols a {\displaystyle a} and b {\displaystyle b} , the sentence Q ( a ) ∨ P ( b ) {\displaystyle Q(a)\lor P(b)} is a ground formula. A ground expression is a ground term or ground formula.
+Consider the following expressions in first order logic over a signature containing the constant symbols 0 {\displaystyle 0} and 1 {\displaystyle 1} for the numbers 0 and 1, respectively, a unary function symbol s {\displaystyle s} for the successor function and a binary function symbol + {\displaystyle +} for addition.
+What follows is a formal definition for first-order languages . Let a first-order language be given, with C {\displaystyle C} the set of constant symbols, F {\displaystyle F} the set of functional operators, and P {\displaystyle P} the set of predicate symbols .
+A ground term is a term that contains no variables. Ground terms may be defined by logical recursion (formula-recursion):
+Roughly speaking, the Herbrand universe is the set of all ground terms.
+A ground predicate , ground atom or ground literal is an atomic formula all of whose argument terms are ground terms.
+If p ∈ P {\displaystyle p\in P} is an n {\displaystyle n} -ary predicate symbol and α 1 , α 2 , … , α n {\displaystyle \alpha _{1},\alpha _{2},\ldots ,\alpha _{n}} are ground terms, then p ( α 1 , α 2 , … , α n ) {\displaystyle p\left(\alpha _{1},\alpha _{2},\ldots ,\alpha _{n}\right)} is a ground predicate or ground atom.
+Roughly speaking, the Herbrand base is the set of all ground atoms, [ 1 ] while a Herbrand interpretation assigns a truth value to each ground atom in the base.
+A ground formula or ground clause is a formula without variables.
+Ground formulas may be defined by syntactic recursion as follows:
+Ground formulas are a particular kind of closed formulas .

@@ -1,0 +1,413 @@
+{
+  "file_count": 92,
+  "hanzi_total": 209945,
+  "hanzi_vocab_size": 3606,
+  "hanzi_entropy": 9.710376777571941,
+  "word_total": 110228,
+  "word_vocab_size": 18403,
+  "word_entropy": 11.697609863626042,
+  "top_hanzi": [
+    {
+      "token": "的",
+      "count": 5823
+    },
+    {
+      "token": "中",
+      "count": 2510
+    },
+    {
+      "token": "一",
+      "count": 2409
+    },
+    {
+      "token": "国",
+      "count": 1982
+    },
+    {
+      "token": "在",
+      "count": 1759
+    },
+    {
+      "token": "年",
+      "count": 1677
+    },
+    {
+      "token": "人",
+      "count": 1663
+    },
+    {
+      "token": "是",
+      "count": 1599
+    },
+    {
+      "token": "大",
+      "count": 1372
+    },
+    {
+      "token": "平",
+      "count": 1365
+    },
+    {
+      "token": "民",
+      "count": 1359
+    },
+    {
+      "token": "新",
+      "count": 1216
+    },
+    {
+      "token": "近",
+      "count": 1197
+    },
+    {
+      "token": "发",
+      "count": 1128
+    },
+    {
+      "token": "不",
+      "count": 1058
+    },
+    {
+      "token": "有",
+      "count": 1036
+    },
+    {
+      "token": "展",
+      "count": 998
+    },
+    {
+      "token": "和",
+      "count": 997
+    },
+    {
+      "token": "地",
+      "count": 997
+    },
+    {
+      "token": "记",
+      "count": 973
+    },
+    {
+      "token": "化",
+      "count": 948
+    },
+    {
+      "token": "了",
+      "count": 946
+    },
+    {
+      "token": "全",
+      "count": 932
+    },
+    {
+      "token": "生",
+      "count": 929
+    },
+    {
+      "token": "到",
+      "count": 923
+    },
+    {
+      "token": "主",
+      "count": 908
+    },
+    {
+      "token": "要",
+      "count": 902
+    },
+    {
+      "token": "日",
+      "count": 882
+    },
+    {
+      "token": "上",
+      "count": 877
+    },
+    {
+      "token": "为",
+      "count": 874
+    },
+    {
+      "token": "会",
+      "count": 855
+    },
+    {
+      "token": "作",
+      "count": 836
+    },
+    {
+      "token": "来",
+      "count": 826
+    },
+    {
+      "token": "习",
+      "count": 823
+    },
+    {
+      "token": "业",
+      "count": 819
+    },
+    {
+      "token": "总",
+      "count": 811
+    },
+    {
+      "token": "出",
+      "count": 803
+    },
+    {
+      "token": "月",
+      "count": 786
+    },
+    {
+      "token": "建",
+      "count": 781
+    },
+    {
+      "token": "家",
+      "count": 780
+    },
+    {
+      "token": "书",
+      "count": 752
+    },
+    {
+      "token": "时",
+      "count": 750
+    },
+    {
+      "token": "文",
+      "count": 733
+    },
+    {
+      "token": "成",
+      "count": 726
+    },
+    {
+      "token": "同",
+      "count": 699
+    },
+    {
+      "token": "个",
+      "count": 696
+    },
+    {
+      "token": "工",
+      "count": 695
+    },
+    {
+      "token": "之",
+      "count": 691
+    },
+    {
+      "token": "代",
+      "count": 649
+    },
+    {
+      "token": "这",
+      "count": 648
+    }
+  ],
+  "top_words": [
+    {
+      "token": "的",
+      "count": 5768
+    },
+    {
+      "token": "在",
+      "count": 1467
+    },
+    {
+      "token": "是",
+      "count": 1048
+    },
+    {
+      "token": "和",
+      "count": 870
+    },
+    {
+      "token": "了",
+      "count": 741
+    },
+    {
+      "token": "月",
+      "count": 705
+    },
+    {
+      "token": "习近平",
+      "count": 688
+    },
+    {
+      "token": "总书记",
+      "count": 660
+    },
+    {
+      "token": "发展",
+      "count": 619
+    },
+    {
+      "token": "年",
+      "count": 617
+    },
+    {
+      "token": "中国",
+      "count": 612
+    },
+    {
+      "token": "日",
+      "count": 544
+    },
+    {
+      "token": "到",
+      "count": 444
+    },
+    {
+      "token": "有",
+      "count": 414
+    },
+    {
+      "token": "中",
+      "count": 402
+    },
+    {
+      "token": "上",
+      "count": 397
+    },
+    {
+      "token": "也",
+      "count": 387
+    },
+    {
+      "token": "新",
+      "count": 386
+    },
+    {
+      "token": "主席",
+      "count": 359
+    },
+    {
+      "token": "为",
+      "count": 356
+    },
+    {
+      "token": "習近",
+      "count": 349
+    },
+    {
+      "token": "人民",
+      "count": 345
+    },
+    {
+      "token": "要",
+      "count": 337
+    },
+    {
+      "token": "等",
+      "count": 331
+    },
+    {
+      "token": "详细",
+      "count": 326
+    },
+    {
+      "token": "从",
+      "count": 325
+    },
+    {
+      "token": "与",
+      "count": 315
+    },
+    {
+      "token": "文化",
+      "count": 287
+    },
+    {
+      "token": "对",
+      "count": 282
+    },
+    {
+      "token": "詳細",
+      "count": 281
+    },
+    {
+      "token": "建设",
+      "count": 275
+    },
+    {
+      "token": "考察",
+      "count": 261
+    },
+    {
+      "token": "工作",
+      "count": 253
+    },
+    {
+      "token": "一个",
+      "count": 243
+    },
+    {
+      "token": "世界",
+      "count": 220
+    },
+    {
+      "token": "国家",
+      "count": 219
+    },
+    {
+      "token": "向",
+      "count": 218
+    },
+    {
+      "token": "着",
+      "count": 215
+    },
+    {
+      "token": "都",
+      "count": 215
+    },
+    {
+      "token": "记者",
+      "count": 214
+    },
+    {
+      "token": "产业",
+      "count": 210
+    },
+    {
+      "token": "我们",
+      "count": 205
+    },
+    {
+      "token": "重要",
+      "count": 203
+    },
+    {
+      "token": "不",
+      "count": 202
+    },
+    {
+      "token": "就",
+      "count": 199
+    },
+    {
+      "token": "科技",
+      "count": 191
+    },
+    {
+      "token": "人民网",
+      "count": 178
+    },
+    {
+      "token": "以",
+      "count": 177
+    },
+    {
+      "token": "历史",
+      "count": 173
+    },
+    {
+      "token": "创新",
+      "count": 173
+    }
+  ]
+}

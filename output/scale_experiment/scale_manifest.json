@@ -1,0 +1,41 @@
+[
+  {
+    "scale": "scale_1",
+    "ratio": 0.3,
+    "en_file_count": 60,
+    "zh_file_count": 46,
+    "en_letter_entropy": 4.1592475547175765,
+    "en_word_entropy": 10.232449838328032,
+    "zh_hanzi_entropy": 9.54533983923669,
+    "zh_word_entropy": 11.248712260526386,
+    "zipf_head_fit_slope": -0.9570832430516083,
+    "zipf_head_fit_r2": 0.992265368370832,
+    "zipf_like": true
+  },
+  {
+    "scale": "scale_2",
+    "ratio": 0.6,
+    "en_file_count": 120,
+    "zh_file_count": 92,
+    "en_letter_entropy": 4.164469157539288,
+    "en_word_entropy": 10.282020607326102,
+    "zh_hanzi_entropy": 9.710376777571941,
+    "zh_word_entropy": 11.697609863626042,
+    "zipf_head_fit_slope": -0.9731747377088015,
+    "zipf_head_fit_r2": 0.9922597827267874,
+    "zipf_like": true
+  },
+  {
+    "scale": "scale_3",
+    "ratio": 1.0,
+    "en_file_count": 200,
+    "zh_file_count": 153,
+    "en_letter_entropy": 4.168668219631518,
+    "en_word_entropy": 10.292781014072018,
+    "zh_hanzi_entropy": 9.771371514036371,
+    "zh_word_entropy": 11.960335219092283,
+    "zipf_head_fit_slope": -0.98457105730855,
+    "zipf_head_fit_r2": 0.9926983353595767,
+    "zipf_like": true
+  }
+]

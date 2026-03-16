@@ -1,0 +1,68 @@
+Glossary of artificial intelligence - Wikipedia
+
+This glossary of artificial intelligence is a list of definitions of terms and concepts relevant to the study of artificial intelligence (AI), its subdisciplines, and related fields. Related glossaries include Glossary of computer science , Glossary of robotics , Glossary of machine vision , and Glossary of logic .
+Pronounced "A-star".
+Also abduction .
+Also adaptive network-based fuzzy inference system .
+Also artificial emotional intelligence or emotion AI .
+Also fuzzy string searching .
+Also argumentation system .
+Also machine intelligence .
+Also simply AI planning .
+Also self-driving car , robot car , and driverless car .
+Also backward reasoning .
+Also stochastic Hopfield network with hidden units .
+Also propositional satisfiability problem ; abbreviated SATISFIABILITY or SAT .
+Also bagging or bootstrapping .
+Also self-learning know-how system .
+Also exhaustive search or generate and test .
+Also smartbot , talkbot , chatterbot , bot , IM bot , interactive agent , conversational interface , or artificial conversational entity .
+Also clustering .
+Also artificial creativity , mechanical creativity , creative computing , or creative computation .
+Also theoretical neuroscience or mathematical neuroscience .
+Also algorithmic number theory .
+Also statistical computing .
+Also conlang .
+Also recombination .
+Also dataset .
+Also enterprise data warehouse ( EDW ).
+Also theory of choice .
+Also epigenetic robotics .
+Also conversational agent ( CA ).
+Also dimension reduction .
+Also decentralized artificial intelligence .
+Also dilution .
+Also interface agent .
+Also representation learning .
+Also first-order predicate calculus or predicate logic .
+Also forward reasoning .
+Also friendly AI or FAI .
+Also graph search .
+Also cognitive augmentation , machine augmented intelligence , and enhanced intelligence .
+Also virtual assistant or personal digital assistant .
+Also logic tree .
+Also Clique Tree .
+Also mathematical programming .
+Also computer audition ( CA ).
+Also mechatronic engineering .
+Also self-organized system .
+Also entity identification , entity chunking , and entity extraction .
+Also brain–computer interface ( BCI ), neural-control interface ( NCI ), mind-machine interface ( MMI ), direct neural interface ( DNI ), or brain–machine interface ( BMI ).
+Also neuromorphic computing .
+Also non-deterministic polynomial-time hardness .
+Also Ockham's razor or Ocham's razor .
+Also ontology extraction , ontology generation , or ontology acquisition .
+Also pathing .
+Also first-order logic , predicate logic , and first-order predicate calculus .
+Also rationality principle .
+Also propositional logic , statement logic , sentential calculus , sentential logic , and zeroth-order logic .
+Also random decision forest .
+Also frame network .
+Also reasoning engine , rules engine , or simply reasoner .
+Also weak supervision .
+Also simply SLD resolution .
+Also sparse coding or SDL .
+Also simply the singularity .
+Abbreviated H+ or h+ .
+Also tree search .
+Also narrow AI .

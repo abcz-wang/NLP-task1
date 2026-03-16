@@ -1,0 +1,317 @@
+{
+  "file_count": 60,
+  "letter_total": 863307,
+  "letter_vocab_size": 26,
+  "letter_entropy": 4.1592475547175765,
+  "word_total": 162079,
+  "word_vocab_size": 13354,
+  "word_entropy": 10.232449838328032,
+  "top_letters": [
+    {
+      "token": "e",
+      "count": 105025
+    },
+    {
+      "token": "t",
+      "count": 76121
+    },
+    {
+      "token": "a",
+      "count": 75933
+    },
+    {
+      "token": "i",
+      "count": 71324
+    },
+    {
+      "token": "n",
+      "count": 65355
+    },
+    {
+      "token": "o",
+      "count": 61297
+    },
+    {
+      "token": "s",
+      "count": 60280
+    },
+    {
+      "token": "r",
+      "count": 52618
+    },
+    {
+      "token": "l",
+      "count": 37122
+    },
+    {
+      "token": "c",
+      "count": 33979
+    },
+    {
+      "token": "h",
+      "count": 32897
+    },
+    {
+      "token": "d",
+      "count": 31131
+    },
+    {
+      "token": "m",
+      "count": 23791
+    },
+    {
+      "token": "u",
+      "count": 23765
+    },
+    {
+      "token": "p",
+      "count": 21248
+    },
+    {
+      "token": "g",
+      "count": 18865
+    },
+    {
+      "token": "f",
+      "count": 17882
+    },
+    {
+      "token": "y",
+      "count": 12602
+    },
+    {
+      "token": "b",
+      "count": 12167
+    },
+    {
+      "token": "w",
+      "count": 9956
+    },
+    {
+      "token": "v",
+      "count": 9505
+    },
+    {
+      "token": "k",
+      "count": 4569
+    },
+    {
+      "token": "x",
+      "count": 2662
+    },
+    {
+      "token": "z",
+      "count": 1177
+    },
+    {
+      "token": "j",
+      "count": 1097
+    },
+    {
+      "token": "q",
+      "count": 939
+    }
+  ],
+  "top_words": [
+    {
+      "token": "the",
+      "count": 8405
+    },
+    {
+      "token": "of",
+      "count": 5162
+    },
+    {
+      "token": "to",
+      "count": 4481
+    },
+    {
+      "token": "and",
+      "count": 4434
+    },
+    {
+      "token": "in",
+      "count": 3757
+    },
+    {
+      "token": "a",
+      "count": 3633
+    },
+    {
+      "token": "that",
+      "count": 2228
+    },
+    {
+      "token": "is",
+      "count": 2142
+    },
+    {
+      "token": "for",
+      "count": 1696
+    },
+    {
+      "token": "as",
+      "count": 1685
+    },
+    {
+      "token": "ai",
+      "count": 1648
+    },
+    {
+      "token": "be",
+      "count": 1132
+    },
+    {
+      "token": "with",
+      "count": 1097
+    },
+    {
+      "token": "or",
+      "count": 1094
+    },
+    {
+      "token": "are",
+      "count": 1087
+    },
+    {
+      "token": "by",
+      "count": 1063
+    },
+    {
+      "token": "on",
+      "count": 968
+    },
+    {
+      "token": "it",
+      "count": 911
+    },
+    {
+      "token": "an",
+      "count": 898
+    },
+    {
+      "token": "can",
+      "count": 761
+    },
+    {
+      "token": "have",
+      "count": 754
+    },
+    {
+      "token": "from",
+      "count": 696
+    },
+    {
+      "token": "this",
+      "count": 687
+    },
+    {
+      "token": "such",
+      "count": 665
+    },
+    {
+      "token": "which",
+      "count": 600
+    },
+    {
+      "token": "not",
+      "count": 590
+    },
+    {
+      "token": "was",
+      "count": 562
+    },
+    {
+      "token": "has",
+      "count": 557
+    },
+    {
+      "token": "used",
+      "count": 537
+    },
+    {
+      "token": "data",
+      "count": 518
+    },
+    {
+      "token": "systems",
+      "count": 470
+    },
+    {
+      "token": "also",
+      "count": 458
+    },
+    {
+      "token": "more",
+      "count": 440
+    },
+    {
+      "token": "been",
+      "count": 414
+    },
+    {
+      "token": "human",
+      "count": 383
+    },
+    {
+      "token": "intelligence",
+      "count": 378
+    },
+    {
+      "token": "they",
+      "count": 377
+    },
+    {
+      "token": "their",
+      "count": 367
+    },
+    {
+      "token": "artificial",
+      "count": 366
+    },
+    {
+      "token": "one",
+      "count": 365
+    },
+    {
+      "token": "other",
+      "count": 361
+    },
+    {
+      "token": "at",
+      "count": 361
+    },
+    {
+      "token": "its",
+      "count": 354
+    },
+    {
+      "token": "machine",
+      "count": 354
+    },
+    {
+      "token": "use",
+      "count": 353
+    },
+    {
+      "token": "these",
+      "count": 348
+    },
+    {
+      "token": "if",
+      "count": 345
+    },
+    {
+      "token": "may",
+      "count": 339
+    },
+    {
+      "token": "some",
+      "count": 336
+    },
+    {
+      "token": "learning",
+      "count": 335
+    }
+  ]
+}

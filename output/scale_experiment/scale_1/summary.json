@@ -1,0 +1,13 @@
+{
+  "scale": "scale_1",
+  "ratio": 0.3,
+  "en_file_count": 60,
+  "zh_file_count": 46,
+  "en_letter_entropy": 4.1592475547175765,
+  "en_word_entropy": 10.232449838328032,
+  "zh_hanzi_entropy": 9.54533983923669,
+  "zh_word_entropy": 11.248712260526386,
+  "zipf_head_fit_slope": -0.9570832430516083,
+  "zipf_head_fit_r2": 0.992265368370832,
+  "zipf_like": true
+}
